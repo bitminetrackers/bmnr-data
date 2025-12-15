@@ -1,348 +1,1030 @@
 {
   "BMNR": {
-    "price": 39.21,
-    "day_gain": 4.21,
-    "day_gain_pct": 12.0286,
-    "market_cap": 16796967694,
-    "market_cap_day_gain": 1803499624,
-    "market_cap_day_gain_pct": 10.737054789016396,
+    "price": 12.69,
+    "day_gain": -0.52,
+    "day_gain_pct": -3.9561,
+    "market_cap": 7822699754,
+    "market_cap_day_gain": -322220722,
+    "market_cap_day_gain_pct": -4.11904754439028,
     "basic_shares_outstanding": 302378674,
-    "assumed_diluted_shares_outstanding": 428384802
+    "assumed_diluted_shares_outstanding": 616572328
   },
   "ETH": {
-    "price": 3316.42,
-    "day_gain": -4.69,
-    "day_gain_pct": -0.1413,
-    "market_cap": 400276160512,
-    "market_cap_day_gain": -566495490,
-    "market_cap_day_gain_pct": -0.1415261626903048,
-    "circulating_supply": 120695216
+    "price": 1495.4,
+    "day_gain": -53.36,
+    "day_gain_pct": -3.4453,
+    "market_cap": 183197171712,
+    "market_cap_day_gain": -6528972018,
+    "market_cap_day_gain_pct": -3.563904375671282,
+    "circulating_supply": 122358480
   },
   "BMNR_ETH": {
-    "holdings": 3864951,
-    "value": 12817806155.02002,
-    "ownership_pct": 3.2022404268285163,
-    "goal_progress_pct": 64.04480853657033,
-    "average_cost_per_eth": 3964.346795341002,
+    "holdings": 6128452,
+    "value": 9164487270.42041,
+    "ownership_pct": 5.008604225877929,
+    "goal_progress_pct": 100.17208451755857,
+    "average_cost_per_eth": 3340.539988891159,
     "ownership_trend": [
       {
         "date": "2025-07-13",
-        "ownership_pct": 0.13515282991829602
+        "ownership_pct": 0.1333311757386983
       },
       {
         "date": "2025-07-20",
-        "ownership_pct": 0.2491134362773749
+        "ownership_pct": 0.24571815537427402
       },
       {
         "date": "2025-07-27",
-        "ownership_pct": 0.46959607744519055
+        "ownership_pct": 0.4632094154814607
       },
       {
         "date": "2025-08-03",
-        "ownership_pct": 0.5178191984013683
+        "ownership_pct": 0.5107811081013756
       },
       {
         "date": "2025-08-06",
-        "ownership_pct": 0.690278395127111
+        "ownership_pct": 0.6808960032847744
       },
       {
         "date": "2025-08-11",
-        "ownership_pct": 0.9530236890250895
+        "ownership_pct": 0.940069703383043
       },
       {
         "date": "2025-08-17",
-        "ownership_pct": 1.2621651880551752
+        "ownership_pct": 1.2450015724288173
       },
       {
         "date": "2025-08-25",
-        "ownership_pct": 1.4200223147204112
+        "ownership_pct": 1.400712888881915
       },
       {
         "date": "2025-08-28",
-        "ownership_pct": 1.4853032783006082
+        "ownership_pct": 1.4651064642189082
       },
       {
         "date": "2025-09-02",
-        "ownership_pct": 1.5468500425070701
+        "ownership_pct": 1.525816600533122
       },
       {
         "date": "2025-09-08",
-        "ownership_pct": 1.7146023418194138
+        "ownership_pct": 1.6912885808977034
       },
       {
         "date": "2025-09-15",
-        "ownership_pct": 1.7822785950356141
+        "ownership_pct": 1.7584952019672033
       },
       {
         "date": "2025-09-22",
-        "ownership_pct": 2.0017810813644843
+        "ownership_pct": 1.9745635937942345
       },
       {
         "date": "2025-09-29",
-        "ownership_pct": 2.196358801826909
+        "ownership_pct": 2.1664963474538097
       },
       {
         "date": "2025-10-06",
-        "ownership_pct": 2.344874216058406
+        "ownership_pct": 2.312992936819745
       },
       {
         "date": "2025-10-13",
-        "ownership_pct": 2.512268589005218
+        "ownership_pct": 2.4781118562440465
       },
       {
         "date": "2025-10-20",
-        "ownership_pct": 2.681145207942625
+        "ownership_pct": 2.6446928729418673
       },
       {
         "date": "2025-10-27",
-        "ownership_pct": 2.744987837794665
+        "ownership_pct": 2.707667666352181
       },
       {
         "date": "2025-11-03",
-        "ownership_pct": 2.813220036823995
+        "ownership_pct": 2.774972359905092
       },
       {
         "date": "2025-11-10",
-        "ownership_pct": 2.9046080832234478
+        "ownership_pct": 2.865107510325398
       },
       {
         "date": "2025-11-17",
-        "ownership_pct": 2.949478130102522
+        "ownership_pct": 2.909383967502702
       },
       {
         "date": "2025-11-24",
-        "ownership_pct": 3.0073279789316585
+        "ownership_pct": 2.966447441975415
       },
       {
         "date": "2025-12-01",
-        "ownership_pct": 3.087528340808471
+        "ownership_pct": 3.04555761071893
       },
       {
         "date": "2025-12-08",
-        "ownership_pct": 3.2022404268285163
+        "ownership_pct": 3.1587103729958073
+      },
+      {
+        "date": "2025-12-15",
+        "ownership_pct": 3.2422836570052196
+      },
+      {
+        "date": "2025-12-22",
+        "ownership_pct": 3.3230724997564534
+      },
+      {
+        "date": "2025-12-29",
+        "ownership_pct": 3.3594108066723285
+      },
+      {
+        "date": "2026-1-05",
+        "ownership_pct": 3.3863619423843776
+      },
+      {
+        "date": "2026-1-12",
+        "ownership_pct": 3.4061938330714794
+      },
+      {
+        "date": "2026-1-19",
+        "ownership_pct": 3.435017335945984
+      },
+      {
+        "date": "2026-1-26",
+        "ownership_pct": 3.4679549794995816
+      },
+      {
+        "date": "2026-10-12",
+        "ownership_pct": 3.4781970158504745
+      },
+      {
+        "date": "2026-10-12",
+        "ownership_pct": 3.4884390522013677
+      },
+      {
+        "date": "2026-10-19",
+        "ownership_pct": 3.498683540364346
+      },
+      {
+        "date": "2026-10-26",
+        "ownership_pct": 3.5072256536694475
+      },
+      {
+        "date": "2026-10-5",
+        "ownership_pct": 3.519576248413678
+      },
+      {
+        "date": "2026-11-16",
+        "ownership_pct": 3.5258308210432165
+      },
+      {
+        "date": "2026-11-2",
+        "ownership_pct": 3.53283728271224
+      },
+      {
+        "date": "2026-11-23",
+        "ownership_pct": 3.539227522277165
+      },
+      {
+        "date": "2026-11-30",
+        "ownership_pct": 3.5454714703876675
+      },
+      {
+        "date": "2026-11-9",
+        "ownership_pct": 3.5533066445415145
+      },
+      {
+        "date": "2026-12-07",
+        "ownership_pct": 3.5603539697452926
+      },
+      {
+        "date": "2026-12-14",
+        "ownership_pct": 3.5665472470726995
+      },
+      {
+        "date": "2026-12-21",
+        "ownership_pct": 3.571898735584162
+      },
+      {
+        "date": "2026-2-02",
+        "ownership_pct": 3.6060508433906664
+      },
+      {
+        "date": "2026-2-09",
+        "ownership_pct": 3.639242658130438
+      },
+      {
+        "date": "2026-2-17",
+        "ownership_pct": 3.676640147867152
+      },
+      {
+        "date": "2026-2-23",
+        "ownership_pct": 3.7184533511694493
+      },
+      {
+        "date": "2026-3-02",
+        "ownership_pct": 3.7600753131290943
+      },
+      {
+        "date": "2026-3-09",
+        "ownership_pct": 3.8099092110330237
+      },
+      {
+        "date": "2026-3-16",
+        "ownership_pct": 3.8597619061629405
+      },
+      {
+        "date": "2026-3-23",
+        "ownership_pct": 3.9131631906509465
+      },
+      {
+        "date": "2026-3-30",
+        "ownership_pct": 3.9713357014568995
+      },
+      {
+        "date": "2026-4-06",
+        "ownership_pct": 4.029567873023594
+      },
+      {
+        "date": "2026-4-13",
+        "ownership_pct": 4.088022342219355
+      },
+      {
+        "date": "2026-4-20",
+        "ownership_pct": 4.171079111149469
+      },
+      {
+        "date": "2026-4-27",
+        "ownership_pct": 4.254359812250038
+      },
+      {
+        "date": "2026-5-04",
+        "ownership_pct": 4.337513019122173
+      },
+      {
+        "date": "2026-5-11",
+        "ownership_pct": 4.3593006385826305
+      },
+      {
+        "date": "2026-5-18",
+        "ownership_pct": 4.417876063841264
+      },
+      {
+        "date": "2026-5-26",
+        "ownership_pct": 4.509362979991252
+      },
+      {
+        "date": "2026-6-01",
+        "ownership_pct": 4.531018201599105
+      },
+      {
+        "date": "2026-6-08",
+        "ownership_pct": 4.63478787902563
+      },
+      {
+        "date": "2026-6-15",
+        "ownership_pct": 4.697620467334998
+      },
+      {
+        "date": "2026-6-22",
+        "ownership_pct": 4.740284449430885
+      },
+      {
+        "date": "2026-6-29",
+        "ownership_pct": 4.762419408936757
+      },
+      {
+        "date": "2026-7-13",
+        "ownership_pct": 4.78514035153101
+      },
+      {
+        "date": "2026-7-20",
+        "ownership_pct": 4.7912126727955435
+      },
+      {
+        "date": "2026-7-27",
+        "ownership_pct": 4.799341247128928
+      },
+      {
+        "date": "2026-7-6",
+        "ownership_pct": 4.833827618649725
+      },
+      {
+        "date": "2026-8-03",
+        "ownership_pct": 4.842326416607986
+      },
+      {
+        "date": "2026-8-10",
+        "ownership_pct": 4.848366864315412
+      },
+      {
+        "date": "2026-8-17",
+        "ownership_pct": 4.856479093234895
+      },
+      {
+        "date": "2026-8-24",
+        "ownership_pct": 4.882997075478545
+      },
+      {
+        "date": "2026-8-31",
+        "ownership_pct": 4.9267218749366615
+      },
+      {
+        "date": "2026-9-14",
+        "ownership_pct": 4.948935292429262
+      },
+      {
+        "date": "2026-9-21",
+        "ownership_pct": 4.971460907327387
+      },
+      {
+        "date": "2026-9-28",
+        "ownership_pct": 4.9856503611355745
+      },
+      {
+        "date": "2026-9-8",
+        "ownership_pct": 5.008604225877929
       }
     ],
     "weighted_avg_cost_curve": [
       {
         "date": "2025-07-13",
-        "weighted_avg_cost": 2794.0662199689805
+        "weighted_avg_cost": 2793.74081475034
       },
       {
         "date": "2025-07-20",
-        "weighted_avg_cost": 3135.533332446419
+        "weighted_avg_cost": 3135.648050768816
       },
       {
         "date": "2025-07-27",
-        "weighted_avg_cost": 3371.2144676946964
+        "weighted_avg_cost": 3371.238259912205
       },
       {
         "date": "2025-08-03",
-        "weighted_avg_cost": 3382.4629021909395
+        "weighted_avg_cost": 3382.4574901117467
       },
       {
         "date": "2025-08-06",
-        "weighted_avg_cost": 3446.181386405292
+        "weighted_avg_cost": 3446.1772499981994
       },
       {
         "date": "2025-08-11",
-        "weighted_avg_cost": 3632.640059499902
+        "weighted_avg_cost": 3632.636901382737
       },
       {
         "date": "2025-08-17",
-        "weighted_avg_cost": 3807.3760707325127
+        "weighted_avg_cost": 3807.3960652896712
       },
       {
         "date": "2025-08-25",
-        "weighted_avg_cost": 3915.498046851069
+        "weighted_avg_cost": 3915.516323383459
       },
       {
         "date": "2025-08-28",
-        "weighted_avg_cost": 3942.945700037374
+        "weighted_avg_cost": 3942.9632957769422
       },
       {
         "date": "2025-09-02",
-        "weighted_avg_cost": 3957.15235830815
+        "weighted_avg_cost": 3957.169314813446
       },
       {
         "date": "2025-09-08",
-        "weighted_avg_cost": 3992.6524417439864
+        "weighted_avg_cost": 3992.6678764976914
       },
       {
         "date": "2025-09-15",
-        "weighted_avg_cost": 4012.654263699227
+        "weighted_avg_cost": 4011.6416208262613
       },
       {
         "date": "2025-09-22",
-        "weighted_avg_cost": 4061.488023446496
+        "weighted_avg_cost": 4061.5014718262814
       },
       {
         "date": "2025-09-29",
-        "weighted_avg_cost": 4070.0381202610433
+        "weighted_avg_cost": 4070.0504030341485
       },
       {
         "date": "2025-10-06",
-        "weighted_avg_cost": 4102.337166108805
+        "weighted_avg_cost": 4102.348762235689
       },
       {
         "date": "2025-10-13",
-        "weighted_avg_cost": 4102.514592762718
+        "weighted_avg_cost": 4102.525416696898
       },
       {
         "date": "2025-10-20",
-        "weighted_avg_cost": 4099.206869315151
+        "weighted_avg_cost": 4099.217003305927
       },
       {
         "date": "2025-10-27",
-        "weighted_avg_cost": 4094.573737522521
+        "weighted_avg_cost": 4094.583624629912
       },
       {
         "date": "2025-11-03",
-        "weighted_avg_cost": 4085.6100487656613
+        "weighted_avg_cost": 4085.6196749498
       },
       {
         "date": "2025-11-10",
-        "weighted_avg_cost": 4065.611770524939
+        "weighted_avg_cost": 4065.6221900777646
       },
       {
         "date": "2025-11-17",
-        "weighted_avg_cost": 4051.8348103966455
+        "weighted_avg_cost": 4051.841047080827
       },
       {
         "date": "2025-11-24",
-        "weighted_avg_cost": 4029.677775938018
+        "weighted_avg_cost": 4029.6838865470977
       },
       {
         "date": "2025-12-01",
-        "weighted_avg_cost": 3999.060928501524
+        "weighted_avg_cost": 3999.0668721679176
       },
       {
         "date": "2025-12-08",
-        "weighted_avg_cost": 3964.346795341002
+        "weighted_avg_cost": 3964.352517108889
+      },
+      {
+        "date": "2025-12-15",
+        "weighted_avg_cost": 3942.4595593526833
+      },
+      {
+        "date": "2025-12-22",
+        "weighted_avg_cost": 3919.0607337174724
+      },
+      {
+        "date": "2025-12-29",
+        "weighted_avg_cost": 3908.6866993113285
+      },
+      {
+        "date": "2026-1-05",
+        "weighted_avg_cost": 3901.852644901015
+      },
+      {
+        "date": "2026-1-12",
+        "weighted_avg_cost": 3897.5915774562254
+      },
+      {
+        "date": "2026-1-19",
+        "weighted_avg_cost": 3892.614364619852
+      },
+      {
+        "date": "2026-1-26",
+        "weighted_avg_cost": 3883.946614657285
+      },
+      {
+        "date": "2026-10-12",
+        "weighted_avg_cost": 3879.8772800572574
+      },
+      {
+        "date": "2026-10-12",
+        "weighted_avg_cost": 3875.831840541692
+      },
+      {
+        "date": "2026-10-19",
+        "weighted_avg_cost": 3871.6568652276046
+      },
+      {
+        "date": "2026-10-26",
+        "weighted_avg_cost": 3867.8527725761455
+      },
+      {
+        "date": "2026-10-5",
+        "weighted_avg_cost": 3863.737098339719
+      },
+      {
+        "date": "2026-11-16",
+        "weighted_avg_cost": 3860.362664699189
+      },
+      {
+        "date": "2026-11-2",
+        "weighted_avg_cost": 3856.076846878567
+      },
+      {
+        "date": "2026-11-23",
+        "weighted_avg_cost": 3852.16019531029
+      },
+      {
+        "date": "2026-11-30",
+        "weighted_avg_cost": 3848.1846742358844
+      },
+      {
+        "date": "2026-11-9",
+        "weighted_avg_cost": 3844.6253366091873
+      },
+      {
+        "date": "2026-12-07",
+        "weighted_avg_cost": 3840.4819966968103
+      },
+      {
+        "date": "2026-12-14",
+        "weighted_avg_cost": 3836.795863539944
+      },
+      {
+        "date": "2026-12-21",
+        "weighted_avg_cost": 3833.6716652316736
+      },
+      {
+        "date": "2026-2-02",
+        "weighted_avg_cost": 3829.411587447751
+      },
+      {
+        "date": "2026-2-09",
+        "weighted_avg_cost": 3814.368082800462
+      },
+      {
+        "date": "2026-2-17",
+        "weighted_avg_cost": 3795.862110916511
+      },
+      {
+        "date": "2026-2-23",
+        "weighted_avg_cost": 3774.59977564061
+      },
+      {
+        "date": "2026-3-02",
+        "weighted_avg_cost": 3754.5352948451464
+      },
+      {
+        "date": "2026-3-09",
+        "weighted_avg_cost": 3731.7820428693362
+      },
+      {
+        "date": "2026-3-16",
+        "weighted_avg_cost": 3710.8609336602053
+      },
+      {
+        "date": "2026-3-23",
+        "weighted_avg_cost": 3689.710636419096
+      },
+      {
+        "date": "2026-3-30",
+        "weighted_avg_cost": 3666.0289021016756
+      },
+      {
+        "date": "2026-4-06",
+        "weighted_avg_cost": 3643.1101152049337
+      },
+      {
+        "date": "2026-4-13",
+        "weighted_avg_cost": 3622.703924317309
+      },
+      {
+        "date": "2026-4-20",
+        "weighted_avg_cost": 3596.942996499185
+      },
+      {
+        "date": "2026-4-27",
+        "weighted_avg_cost": 3572.161683927024
+      },
+      {
+        "date": "2026-5-04",
+        "weighted_avg_cost": 3548.5588827872475
+      },
+      {
+        "date": "2026-5-11",
+        "weighted_avg_cost": 3542.3886042564136
+      },
+      {
+        "date": "2026-5-18",
+        "weighted_avg_cost": 3525.2929490758365
+      },
+      {
+        "date": "2026-5-26",
+        "weighted_avg_cost": 3497.449561112573
+      },
+      {
+        "date": "2026-6-01",
+        "weighted_avg_cost": 3490.162177888687
+      },
+      {
+        "date": "2026-6-08",
+        "weighted_avg_cost": 3448.9174478262953
+      },
+      {
+        "date": "2026-6-15",
+        "weighted_avg_cost": 3425.9931034386773
+      },
+      {
+        "date": "2026-6-22",
+        "weighted_avg_cost": 3410.845660621985
+      },
+      {
+        "date": "2026-6-29",
+        "weighted_avg_cost": 3402.9042734585114
+      },
+      {
+        "date": "2026-7-13",
+        "weighted_avg_cost": 3395.013171250336
+      },
+      {
+        "date": "2026-7-20",
+        "weighted_avg_cost": 3393.0170198321352
+      },
+      {
+        "date": "2026-7-27",
+        "weighted_avg_cost": 3390.3104816922414
+      },
+      {
+        "date": "2026-7-6",
+        "weighted_avg_cost": 3378.279698975315
+      },
+      {
+        "date": "2026-8-03",
+        "weighted_avg_cost": 3375.6746302150027
+      },
+      {
+        "date": "2026-8-10",
+        "weighted_avg_cost": 3373.828652306626
+      },
+      {
+        "date": "2026-8-17",
+        "weighted_avg_cost": 3369.4632446215396
+      },
+      {
+        "date": "2026-8-24",
+        "weighted_avg_cost": 3363.3457860490153
+      },
+      {
+        "date": "2026-8-31",
+        "weighted_avg_cost": 3355.1510654314625
+      },
+      {
+        "date": "2026-9-14",
+        "weighted_avg_cost": 3351.119692336249
+      },
+      {
+        "date": "2026-9-21",
+        "weighted_avg_cost": 3347.26328176013
+      },
+      {
+        "date": "2026-9-28",
+        "weighted_avg_cost": 3344.621606638028
+      },
+      {
+        "date": "2026-9-8",
+        "weighted_avg_cost": 3340.539988891159
       }
     ],
     "nav_diluted_history": [
       {
         "date": "2025-07-13",
-        "nav_diluted": 1.4909136908514329
+        "nav_diluted": 0.6723428043489132
       },
       {
         "date": "2025-07-20",
-        "nav_diluted": 2.748049248732053
+        "nav_diluted": 1.23907130308033
       },
       {
         "date": "2025-07-27",
-        "nav_diluted": 5.1802631247633695
+        "nav_diluted": 2.3358041784314256
       },
       {
         "date": "2025-08-03",
-        "nav_diluted": 5.7122276518296085
+        "nav_diluted": 2.575691699459374
       },
       {
         "date": "2025-08-06",
-        "nav_diluted": 7.6146796956905325
+        "nav_diluted": 3.4335220235036195
       },
       {
         "date": "2025-08-11",
-        "nav_diluted": 10.51310628517514
+        "nav_diluted": 4.740444964609722
       },
       {
         "date": "2025-08-17",
-        "nav_diluted": 13.92334411440091
+        "nav_diluted": 6.278110456822782
       },
       {
         "date": "2025-08-25",
-        "nav_diluted": 15.664716096666812
+        "nav_diluted": 7.06330853666354
       },
       {
         "date": "2025-08-28",
-        "nav_diluted": 16.38485109060314
+        "nav_diluted": 7.388022968860371
       },
       {
         "date": "2025-09-02",
-        "nav_diluted": 17.063792948043275
+        "nav_diluted": 7.69416309757189
       },
       {
         "date": "2025-09-08",
-        "nav_diluted": 18.914321715127002
+        "nav_diluted": 8.528580814982
       },
       {
         "date": "2025-09-15",
-        "nav_diluted": 19.660879908000645
+        "nav_diluted": 8.867480459647531
       },
       {
         "date": "2025-09-22",
-        "nav_diluted": 22.082281385435333
+        "nav_diluted": 9.957038304519832
       },
       {
         "date": "2025-09-29",
-        "nav_diluted": 24.22872987302872
+        "nav_diluted": 10.924888510047072
       },
       {
         "date": "2025-10-06",
-        "nav_diluted": 25.867050465457808
+        "nav_diluted": 11.663619922082889
       },
       {
         "date": "2025-10-13",
-        "nav_diluted": 27.71363083339213
+        "nav_diluted": 12.49625727581302
       },
       {
         "date": "2025-10-20",
-        "nav_diluted": 29.57656232650766
+        "nav_diluted": 13.336267478208613
       },
       {
         "date": "2025-10-27",
-        "nav_diluted": 30.280830605343617
+        "nav_diluted": 13.653827485987758
       },
       {
         "date": "2025-11-03",
-        "nav_diluted": 31.03352161263681
+        "nav_diluted": 13.993221676119951
       },
       {
         "date": "2025-11-10",
-        "nav_diluted": 32.04165210934545
+        "nav_diluted": 14.447741929678402
       },
       {
         "date": "2025-11-17",
-        "nav_diluted": 32.53662781382459
+        "nav_diluted": 14.67101272302657
       },
       {
         "date": "2025-11-24",
-        "nav_diluted": 33.17478782634661
+        "nav_diluted": 14.958764002802777
       },
       {
         "date": "2025-12-01",
-        "nav_diluted": 34.05950343019791
+        "nav_diluted": 15.357689103484182
       },
       {
         "date": "2025-12-08",
-        "nav_diluted": 35.32492879832971
+        "nav_diluted": 15.92827917806777
+      },
+      {
+        "date": "2025-12-15",
+        "nav_diluted": 16.349710218694437
+      },
+      {
+        "date": "2025-12-22",
+        "nav_diluted": 16.757100289280178
+      },
+      {
+        "date": "2025-12-29",
+        "nav_diluted": 16.940341748314427
+      },
+      {
+        "date": "2026-01-05",
+        "nav_diluted": 17.076246963764856
+      },
+      {
+        "date": "2026-01-12",
+        "nav_diluted": 17.176252299547983
+      },
+      {
+        "date": "2026-01-19",
+        "nav_diluted": 17.3215992121994
+      },
+      {
+        "date": "2026-01-26",
+        "nav_diluted": 17.48769230717721
+      },
+      {
+        "date": "2026-02-02",
+        "nav_diluted": 18.184061778781363
+      },
+      {
+        "date": "2026-02-09",
+        "nav_diluted": 18.351436570760267
+      },
+      {
+        "date": "2026-02-17",
+        "nav_diluted": 18.540019120834447
+      },
+      {
+        "date": "2026-02-23",
+        "nav_diluted": 18.750868580545
+      },
+      {
+        "date": "2026-03-02",
+        "nav_diluted": 18.960753676595566
+      },
+      {
+        "date": "2026-03-09",
+        "nav_diluted": 19.21204871305448
+      },
+      {
+        "date": "2026-03-16",
+        "nav_diluted": 19.463438537394495
+      },
+      {
+        "date": "2026-03-23",
+        "nav_diluted": 19.73272266520317
+      },
+      {
+        "date": "2026-03-30",
+        "nav_diluted": 20.026066429964853
+      },
+      {
+        "date": "2026-04-06",
+        "nav_diluted": 20.31971104321876
+      },
+      {
+        "date": "2026-04-13",
+        "nav_diluted": 20.6144766261971
+      },
+      {
+        "date": "2026-04-20",
+        "nav_diluted": 21.033303060699353
+      },
+      {
+        "date": "2026-04-27",
+        "nav_diluted": 21.453258707350482
+      },
+      {
+        "date": "2026-05-04",
+        "nav_diluted": 21.87257144489495
+      },
+      {
+        "date": "2026-05-11",
+        "nav_diluted": 21.982438841525727
+      },
+      {
+        "date": "2026-05-18",
+        "nav_diluted": 22.277814363912942
+      },
+      {
+        "date": "2026-05-26",
+        "nav_diluted": 22.73915110248686
+      },
+      {
+        "date": "2026-06-01",
+        "nav_diluted": 22.848350862737643
+      },
+      {
+        "date": "2026-06-08",
+        "nav_diluted": 23.371625299798524
+      },
+      {
+        "date": "2026-06-15",
+        "nav_diluted": 23.688468216651014
+      },
+      {
+        "date": "2026-06-22",
+        "nav_diluted": 23.903607858284843
+      },
+      {
+        "date": "2026-06-29",
+        "nav_diluted": 24.01522677011004
+      },
+      {
+        "date": "2026-07-06",
+        "nav_diluted": 24.375313566809737
+      },
+      {
+        "date": "2026-07-13",
+        "nav_diluted": 24.129800591098522
+      },
+      {
+        "date": "2026-07-20",
+        "nav_diluted": 24.160421197909237
+      },
+      {
+        "date": "2026-07-27",
+        "nav_diluted": 24.201410774670915
+      },
+      {
+        "date": "2026-08-03",
+        "nav_diluted": 24.41817005270806
+      },
+      {
+        "date": "2026-08-10",
+        "nav_diluted": 24.448629932242106
+      },
+      {
+        "date": "2026-08-17",
+        "nav_diluted": 24.48953708475934
+      },
+      {
+        "date": "2026-08-24",
+        "nav_diluted": 24.62325805773202
+      },
+      {
+        "date": "2026-08-31",
+        "nav_diluted": 24.843747032830226
+      },
+      {
+        "date": "2026-09-08",
+        "nav_diluted": 25.256651285369227
+      },
+      {
+        "date": "2026-09-14",
+        "nav_diluted": 24.95576158102875
+      },
+      {
+        "date": "2026-09-21",
+        "nav_diluted": 25.06935043229614
+      },
+      {
+        "date": "2026-09-28",
+        "nav_diluted": 25.140902918897417
+      },
+      {
+        "date": "2026-10-05",
+        "nav_diluted": 17.748000434766002
+      },
+      {
+        "date": "2026-10-12",
+        "nav_diluted": 17.59098637031363
+      },
+      {
+        "date": "2026-10-12",
+        "nav_diluted": 17.53933933874542
+      },
+      {
+        "date": "2026-10-19",
+        "nav_diluted": 17.642645765518502
+      },
+      {
+        "date": "2026-10-26",
+        "nav_diluted": 17.6857206756646
+      },
+      {
+        "date": "2026-11-02",
+        "nav_diluted": 17.814871224282896
+      },
+      {
+        "date": "2026-11-09",
+        "nav_diluted": 17.918091105599313
+      },
+      {
+        "date": "2026-11-16",
+        "nav_diluted": 17.779540071902254
+      },
+      {
+        "date": "2026-11-23",
+        "nav_diluted": 17.847094982648027
+      },
+      {
+        "date": "2026-11-30",
+        "nav_diluted": 17.878581044025392
+      },
+      {
+        "date": "2026-12-07",
+        "nav_diluted": 17.95362831859107
+      },
+      {
+        "date": "2026-12-14",
+        "nav_diluted": 17.984858864810654
+      },
+      {
+        "date": "2026-12-21",
+        "nav_diluted": 18.011844562441414
       }
     ]
   },
+  "BMNR_ETH_STAKING": {
+    "staked_eth": 5227037,
+    "staking_rate_pct": 2.59,
+    "eth_yield_annual": 135380.2583,
+    "usd_yield_annual": 202447641.56700206,
+    "eth_yield_per_basic_share": 0.0004477176135113285,
+    "eth_yield_per_diluted_share": 0.00021956914404371386,
+    "usd_yield_per_basic_share": 0.6695169301754463,
+    "usd_yield_per_diluted_share": 0.3283437033635445
+  },
+  "BMNR_DIVIDEND": {
+    "quarterly_dividend_per_share": 0.01,
+    "annual_dividend_per_share": 0.04,
+    "annual_dividend_total_basic": 12095146.96,
+    "annual_dividend_total_diluted": 24662893.12,
+    "dividend_yield_pct": 0.3152734208742532
+  },
+  "BMNR_TOTAL_YIELD": {
+    "staking_plus_dividend_usd_per_basic_share": 0.7095169301754464,
+    "staking_plus_dividend_yield_pct": 5.59229574361529
+  },
   "BMNR_OCTO": {
-    "holdings": 13698630,
-    "price": 2.859999895095825,
-    "value": 39178080.362956524
+    "holdings": 114964452,
+    "price": 0.5529999732971191,
+    "value": 63575338.886117935
   },
   "BMNR_NAV": {
-    "eth_value": 12817806155.02002,
-    "btc_value": 17679576.0,
-    "cash_value": 1000000000.0,
-    "octo_value": 39178080.362956524,
-    "total_value": 13874663811.382977,
-    "nav_per_basic_share_total": 45.88506070167824,
-    "nav_per_diluted_share_total": 32.38831944225458
+    "eth_value": 9164487270.42041,
+    "btc_value": 10128263.625,
+    "cash_value": 211000000.0,
+    "octo_value": 63575338.886117935,
+    "beast_value": 180000000.0,
+    "total_value": 9449190872.931528,
+    "nav_per_basic_share_total": 31.249528109682522,
+    "nav_per_diluted_share_total": 15.325356724299064
   },
   "derived": {
-    "eth_per_basic_share": 0.012781824025063355,
-    "eth_per_diluted_share": 0.009022147802526383,
-    "eth_value_per_basic_share": 42.389914557995645,
-    "eth_value_per_diluted_share": 29.921243926436073,
-    "": 0.011822984630812198,
-    "nav_basic": 45.88506070167824,
-    "nav_diluted": 32.38831944225458,
-    "ytd_yield_pct": 340.75,
-    "qtd_yield_pct": 31.62
+    "eth_per_basic_share": 0.020267474286232236,
+    "eth_per_diluted_share": 0.009939550838875792,
+    "eth_value_per_basic_share": 30.30798154244307,
+    "eth_value_per_diluted_share": 14.863604567119674,
+    "": 0.008484285002584016,
+    "nav_basic": 31.249528109682522,
+    "nav_diluted": 15.325356724299064,
+    "ytd_yield_pct": 9.16,
+    "qtd_yield_pct": 3.2
   },
-  "timestamp_iso": "2025-12-10T12:25:42.061820+00:00"
+  "timestamp_iso": "2027-01-02T15:55:41.190161+00:00"
 }
